@@ -12,8 +12,10 @@ A user opens the app when they want to ask some friends to hang out. On the home
 # Technical
 ## Models
 - `User` model: 
-  - `Username: string`
-  - `Password: string`
+  - `UID: String`
+  - `DisplayName: String`
+  - `Email: String`
+  - `PhotoURL: String` 
 - `Hangout` model: 
   - `Name: String`
   - `MaxCap: Number`
