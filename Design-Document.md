@@ -24,7 +24,9 @@ A user opens the app when they want to ask some friends to hang out. On the home
 Home Page (hangoutsTableView) view, Contacts view, New Hangout view.
 ​
 ## Controllers
-HangoutsTableViewController, DisplayHangoutViewController
+- `HangoutsTableViewController` 
+- `DisplayHangoutViewController`
+- `LoginViewController`
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
