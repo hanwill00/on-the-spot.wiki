@@ -21,7 +21,7 @@ A user opens the app when they want to ask some friends to hang out. On the home
   - `MaxCap: Number`
 ​
 ## Views
-Home Page (hangoutsTableView) view, Contacts view, New Hangout view.
+Home Page (hangoutsTableView) view, Contacts view, New Hangout view, Log in view
 ​
 ## Controllers
 - `HangoutsTableViewController` 
@@ -34,11 +34,10 @@ Home Page (hangoutsTableView) view, Contacts view, New Hangout view.
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-* Set up the home page 
-  * Design HangoutsTableViewCell
-  * Flesh out HangoutsTableViewController
-* Set up New Hangout View
-* Implement Core Data
+* Set up environment and firebase
+* Build login views and controllers
+* Build views and controllers for home page and new hang out
+
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
